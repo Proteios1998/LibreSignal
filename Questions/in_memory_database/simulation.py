@@ -1,6 +1,7 @@
 """
-All your implementation code for the bank system simulation goes here.
+All your implementation code for the in-memory database simulation goes here.
 """
+
 class InMemoryDatabase:
     def __init__(self):
         pass
